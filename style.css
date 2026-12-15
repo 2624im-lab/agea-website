@@ -187,6 +187,9 @@ a { color: inherit; }
 .store { border: 1px solid var(--line); border-top: 3px solid var(--navy); padding: 32px 30px; border-radius: var(--radius); }
 .store__name { font-size: 20px; color: var(--navy); margin-bottom: 18px; }
 .store { display: flex; flex-direction: column; }
+.store__info { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; margin: -6px 0 20px; font-size: 14px; line-height: 1.6; color: var(--text-sub); }
+.store__info dt { font-weight: 700; color: var(--navy); }
+.store__info a { color: inherit; text-decoration: none; }
 .store__link {
   align-self: flex-start;
   margin-top: auto;
